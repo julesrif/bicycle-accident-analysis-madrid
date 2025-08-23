@@ -1,0 +1,10 @@
+pandas==2.3.1
+matplotlib==3.10.5
+scikit-learn==1.7.1
+scipy==1.16.1
+seaborn==0.13.2
+geopandas
+folium
+
+# For MacOS, you may need to install GDAL using Homebrew:
+# brew install gdal
