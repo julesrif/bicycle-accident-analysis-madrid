@@ -24,27 +24,27 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ### CATEGORICAL ANALYSIS #01  District
 
-![CATEGORICAL ANALYSIS #01  District](output_graphs/CATEGORICAL%20ANALYSIS%20#01_%20District.png)
+![CATEGORICAL ANALYSIS #01  District](output_graphs/CATEGORICAL%20ANALYSIS%20%2301_%20District.png)
 
 ### CATEGORICAL ANALYSIS #02  Accident Type
 
-![CATEGORICAL ANALYSIS #02  Accident Type](output_graphs/CATEGORICAL%20ANALYSIS%20#02_%20Accident%20Type.png)
+![CATEGORICAL ANALYSIS #02  Accident Type](output_graphs/CATEGORICAL%20ANALYSIS%20%2302_%20Accident%20Type.png)
 
 ### CATEGORICAL ANALYSIS #03  Weather Condition
 
-![CATEGORICAL ANALYSIS #03  Weather Condition](output_graphs/CATEGORICAL%20ANALYSIS%20#03_%20Weather%20Condition.png)
+![CATEGORICAL ANALYSIS #03  Weather Condition](output_graphs/CATEGORICAL%20ANALYSIS%20%2303_%20Weather%20Condition.png)
 
 ### CATEGORICAL ANALYSIS #04  Person Type
 
-![CATEGORICAL ANALYSIS #04  Person Type](output_graphs/CATEGORICAL%20ANALYSIS%20#04_%20Person%20Type.png)
+![CATEGORICAL ANALYSIS #04  Person Type](output_graphs/CATEGORICAL%20ANALYSIS%20%2304_%20Person%20Type.png)
 
 ### CATEGORICAL ANALYSIS #05  Age Group
 
-![CATEGORICAL ANALYSIS #05  Age Group](output_graphs/CATEGORICAL%20ANALYSIS%20#05_%20Age%20Group.png)
+![CATEGORICAL ANALYSIS #05  Age Group](output_graphs/CATEGORICAL%20ANALYSIS%20%2305_%20Age%20Group.png)
 
 ### CATEGORICAL ANALYSIS #06  Injury
 
-![CATEGORICAL ANALYSIS #06  Injury](output_graphs/CATEGORICAL%20ANALYSIS%20#06_%20Injury.png)
+![CATEGORICAL ANALYSIS #06  Injury](output_graphs/CATEGORICAL%20ANALYSIS%20%2306_%20Injury.png)
 
 ---
 
@@ -128,19 +128,19 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ### SERIES ANALYSIS #07  Hour
 
-![SERIES ANALYSIS #07  Hour](output_graphs/SERIES%20ANALYSIS%20#07_%20Hour.png)
+![SERIES ANALYSIS #07  Hour](output_graphs/SERIES%20ANALYSIS%20%2307_%20Hour.png)
 
 ### SERIES ANALYSIS #08  Day
 
-![SERIES ANALYSIS #08  Day](output_graphs/SERIES%20ANALYSIS%20#08_%20Day.png)
+![SERIES ANALYSIS #08  Day](output_graphs/SERIES%20ANALYSIS%20%2308_%20Day.png)
 
 ### SERIES ANALYSIS #09  Year
 
-![SERIES ANALYSIS #09  Year](output_graphs/SERIES%20ANALYSIS%20#09_%20Year.png)
+![SERIES ANALYSIS #09  Year](output_graphs/SERIES%20ANALYSIS%20%2309_%20Year.png)
 
 ### SERIES ANALYSIS #10  Month
 
-![SERIES ANALYSIS #10  Month](output_graphs/SERIES%20ANALYSIS%20#10_%20Month.png)
+![SERIES ANALYSIS #10  Month](output_graphs/SERIES%20ANALYSIS%20%2310_%20Month.png)
 
 ---
 
@@ -180,11 +180,11 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ### DISTRICT ANALYSIS #02A  Population vs Estimated Cyclists
 
-![DISTRICT ANALYSIS #02A  Population vs Estimated Cyclists](output_graphs/DISTRICT%20ANALYSIS%20#02A_%20Population%20vs%20Estimated%20Cyclists.png)
+![DISTRICT ANALYSIS #02A  Population vs Estimated Cyclists](output_graphs/DISTRICT%20ANALYSIS%20%2302A_%20Population%20vs%20Estimated%20Cyclists.png)
 
 ### DISTRICT ANALYSIS #04A  Accidents per Cyclist by District and Age
 
-![DISTRICT ANALYSIS #04A  Accidents per Cyclist by District and Age](output_graphs/DISTRICT%20ANALYSIS%20#04A_%20Accidents%20per%20Cyclist%20by%20District%20and%20Age.png)
+![DISTRICT ANALYSIS #04A  Accidents per Cyclist by District and Age](output_graphs/DISTRICT%20ANALYSIS%20%2304A_%20Accidents%20per%20Cyclist%20by%20District%20and%20Age.png)
 
 ---
 
@@ -212,7 +212,7 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ### NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution
 
-![NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution](output_graphs/NORMALIZED%20SERIES%20ANALYSIS%20#01_%20Daily%20Accident%20Distribution.png)
+![NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution](output_graphs/NORMALIZED%20SERIES%20ANALYSIS%20%2301_%20Daily%20Accident%20Distribution.png)
 
 ### NORMALIZED WEEKEND ANALYSIS  Accident Rate Distribution
 

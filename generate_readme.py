@@ -106,8 +106,10 @@ def generate_readme():
                 filename = os.path.basename(img_path)
                 # Clean filename to use as alt text
                 clean_name = filename.replace('.png', '').replace('_', ' ')
-                # Ensure forward slashes for GitHub compatibility and URL encode spaces
-                github_path = img_path.replace('\\', '/').replace(' ', '%20')
+                # Ensure forward slashes for GitHub compatibility and handle multiple spaces
+                github_path = img_path.replace('\\', '/')
+                # Handle special characters that might cause issues
+                github_path = github_path.replace(' ', '%20').replace('#', '%23')
                 f.write(f"### {clean_name}\n\n")
                 f.write(f"![{clean_name}]({github_path})\n\n")
             
