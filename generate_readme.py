@@ -89,7 +89,8 @@ def generate_readme():
         f.write("## 📋 Analysis Index\n\n")
         for key, category in categories.items():
             if category['images']:  # Only show categories with images
-                f.write(f"- [{category['title']}](#{key.replace('_', '-')})\n")
+                anchor = key.replace('_', '-')
+                f.write(f"- [{category['title']}](#{anchor})\n")
         f.write("\n---\n\n")
         
         # Generate each section
@@ -97,7 +98,7 @@ def generate_readme():
             if not category['images']:  # Skip empty categories
                 continue
                 
-            f.write(f"## {category['title']} {{#{key.replace('_', '-')}}}\n\n")
+            f.write(f"## {category['title']}\n\n")
             f.write(f"*{category['description']}*\n\n")
             
             # Show images
@@ -105,9 +106,9 @@ def generate_readme():
                 filename = os.path.basename(img_path)
                 # Clean filename to use as alt text
                 clean_name = filename.replace('.png', '').replace('_', ' ')
-                # Ensure forward slashes for GitHub compatibility
-                github_path = img_path.replace('\\', '/')
-                f.write(f"### {clean_name}\n")
+                # Ensure forward slashes for GitHub compatibility and URL encode spaces
+                github_path = img_path.replace('\\', '/').replace(' ', '%20')
+                f.write(f"### {clean_name}\n\n")
                 f.write(f"![{clean_name}]({github_path})\n\n")
             
             f.write("---\n\n")
