@@ -35,64 +35,6 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ---
 
-## 📅 Temporal Analysis
-
-*Distribution by years, months, days, and hours*
-
-### SERIES ANALYSIS #07  Hour
-
-![SERIES ANALYSIS #07  Hour](output_graphs/SERIES%20ANALYSIS%20%2307_%20Hour.png)
-
-### SERIES ANALYSIS #08  Day
-
-![SERIES ANALYSIS #08  Day](output_graphs/SERIES%20ANALYSIS%20%2308_%20Day.png)
-
-### SERIES ANALYSIS #09  Year
-
-![SERIES ANALYSIS #09  Year](output_graphs/SERIES%20ANALYSIS%20%2309_%20Year.png)
-
-### SERIES ANALYSIS #10  Month
-
-![SERIES ANALYSIS #10  Month](output_graphs/SERIES%20ANALYSIS%20%2310_%20Month.png)
-
-
----
-
-
-## 📊 General Analysis
-
-*Overall variable distribution and categorical analysis*
-
-### BINARY VARIABLES DISTRIBUTION OVERVIEW
-
-![BINARY VARIABLES DISTRIBUTION OVERVIEW](output_graphs/BINARY%20VARIABLES%20DISTRIBUTION%20OVERVIEW.png)
-
-### CATEGORICAL ANALYSIS #01  District
-
-![CATEGORICAL ANALYSIS #01  District](output_graphs/CATEGORICAL%20ANALYSIS%20%2301_%20District.png)
-
-### CATEGORICAL ANALYSIS #02  Accident Type
-
-![CATEGORICAL ANALYSIS #02  Accident Type](output_graphs/CATEGORICAL%20ANALYSIS%20%2302_%20Accident%20Type.png)
-
-### CATEGORICAL ANALYSIS #03  Weather Condition
-
-![CATEGORICAL ANALYSIS #03  Weather Condition](output_graphs/CATEGORICAL%20ANALYSIS%20%2303_%20Weather%20Condition.png)
-
-### CATEGORICAL ANALYSIS #04  Person Type
-
-![CATEGORICAL ANALYSIS #04  Person Type](output_graphs/CATEGORICAL%20ANALYSIS%20%2304_%20Person%20Type.png)
-
-### CATEGORICAL ANALYSIS #05  Age Group
-
-![CATEGORICAL ANALYSIS #05  Age Group](output_graphs/CATEGORICAL%20ANALYSIS%20%2305_%20Age%20Group.png)
-
-### CATEGORICAL ANALYSIS #06  Injury
-
-![CATEGORICAL ANALYSIS #06  Injury](output_graphs/CATEGORICAL%20ANALYSIS%20%2306_%20Injury.png)
-
----
-
 ## 🔗 Association Analysis
 
 *Association strength analysis using Cramér's V*
@@ -166,6 +108,65 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 ![Association Strength Analysis  Cramér's V with 'year'](output_graphs/Association%20Strength%20Analysis_%20Cramér's%20V%20with%20'year'.png)
 
 ---
+
+## 📅 Temporal Analysis
+
+*Distribution by years, months, days, and hours*
+
+### SERIES ANALYSIS #07  Hour
+
+![SERIES ANALYSIS #07  Hour](output_graphs/SERIES%20ANALYSIS%20%2307_%20Hour.png)
+
+### SERIES ANALYSIS #08  Day
+
+![SERIES ANALYSIS #08  Day](output_graphs/SERIES%20ANALYSIS%20%2308_%20Day.png)
+
+### SERIES ANALYSIS #09  Year
+
+![SERIES ANALYSIS #09  Year](output_graphs/SERIES%20ANALYSIS%20%2309_%20Year.png)
+
+### SERIES ANALYSIS #10  Month
+
+![SERIES ANALYSIS #10  Month](output_graphs/SERIES%20ANALYSIS%20%2310_%20Month.png)
+
+
+---
+
+
+## 📊 General Analysis
+
+*Overall variable distribution and categorical analysis*
+
+### BINARY VARIABLES DISTRIBUTION OVERVIEW
+
+![BINARY VARIABLES DISTRIBUTION OVERVIEW](output_graphs/BINARY%20VARIABLES%20DISTRIBUTION%20OVERVIEW.png)
+
+### CATEGORICAL ANALYSIS #01  District
+
+![CATEGORICAL ANALYSIS #01  District](output_graphs/CATEGORICAL%20ANALYSIS%20%2301_%20District.png)
+
+### CATEGORICAL ANALYSIS #02  Accident Type
+
+![CATEGORICAL ANALYSIS #02  Accident Type](output_graphs/CATEGORICAL%20ANALYSIS%20%2302_%20Accident%20Type.png)
+
+### CATEGORICAL ANALYSIS #03  Weather Condition
+
+![CATEGORICAL ANALYSIS #03  Weather Condition](output_graphs/CATEGORICAL%20ANALYSIS%20%2303_%20Weather%20Condition.png)
+
+### CATEGORICAL ANALYSIS #04  Person Type
+
+![CATEGORICAL ANALYSIS #04  Person Type](output_graphs/CATEGORICAL%20ANALYSIS%20%2304_%20Person%20Type.png)
+
+### CATEGORICAL ANALYSIS #05  Age Group
+
+![CATEGORICAL ANALYSIS #05  Age Group](output_graphs/CATEGORICAL%20ANALYSIS%20%2305_%20Age%20Group.png)
+
+### CATEGORICAL ANALYSIS #06  Injury
+
+![CATEGORICAL ANALYSIS #06  Injury](output_graphs/CATEGORICAL%20ANALYSIS%20%2306_%20Injury.png)
+
+---
+
 
 ## 🏘️ District Analysis
 
