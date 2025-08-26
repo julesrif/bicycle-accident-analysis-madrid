@@ -41,6 +41,7 @@ The graphs presented in this document are designed for standalone interpretation
 # Declaration of use of AI tools
 Visualisation from Chi^2 onwards were enhanced with Claude Sonnet 4 (Anthropic, 2025). Interpretation and analytical conclusions are the autorh's own.
 ChatGPT (OpenAI, 2025) was used to correct English grammar and translate glossaries.
+
 ---
 
 ## 🗺️ Yearly Maps
@@ -304,6 +305,9 @@ This analysis includes:
 
 
 **Resources:**
+
+Anthropic, 2025. Claude Sonnet 4 [AI model]. Anthropic. Release May 2025. Available at: https://claude.ai
+
 Ayuntamiento de Madrid (2025) Accidentes de tráfico con implicación de bicicletas. [Online]. 
 Availabe at: https://datos.madrid.es/portal/site/egob/menuitem.c05c1f754a33a9fbe4b2e4b284f1a5a0/?vgnextoid=20f4a87ebb65b510VgnVCM1000001d4a900aRCRD (Accessed: 16 August 2025)
 
@@ -318,5 +322,9 @@ Ayuntamiento de Madrid (2025) Festivos regionales y locales — histórico [Onli
 
 Ayuntamiento de Madrid (2024) Informe de Resultados. Área de Acción: Movilidad y Transporte - Encuesta de Calidad de Vida y Satisfacción con los Servicios Públicos de la Ciudad de Madrid 2024 - Nivel Distrito. [Online]. Available at: https://www.madrid.es/UnidadesDescentralizadas/Calidad/Observatorio_Ciudad/06_S_Percepcion/EncuestasCalidad/EncuestaMadrides/ficheros/2024/2_distritos/Movilidad_y_Transporte.pdf (Accessed: 23 de agosto de 2025).
 
+
+OpenAI, 2025. ChatGPT [AI model]. OpenAI. Release 2025. Available at: https://chat.openai.com
+
 U.S. Naval Observatory, Astronomical Applications Dept. (2025) Table of Sunrise/Sunset, Moonrise/Moonset, or Twilight Times for an Entire Year. [Online]. U.S. Naval Observatory. Available at: https://aa.usno.navy.mil/data/RS_OneYear
  (Accessed: 24 August 2025).
+
