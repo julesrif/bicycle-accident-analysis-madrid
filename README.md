@@ -1,10 +1,7 @@
 # 🚴‍♂️ Bicycle Accidents Analysis in Madrid, Spain 
 
 This project contains a comprehensive analysis of bicycle accidents in Madrid, including temporal, geographic, demographic analysis and statistical associations.
-
-Source:
-Ayuntamiento de Madrid (2025) Accidentes de tráfico con implicación de bicicletas. 
-Availabe at: https://datos.madrid.es/portal/site/egob/menuitem.c05c1f754a33a9fbe4b2e4b284f1a5a0/?vgnextoid=20f4a87ebb65b510VgnVCM1000001d4a900aRCRD (Accessed: 16 August 2025)
+Based on bicycle traffic accidents report from Ayuntamiento de Madrid (2025).
 
 ---
 
@@ -225,9 +222,7 @@ As there are few holidays than regular days, we ponder the occurence of each kin
 ## 🏘️ District Analysis
 
 *Demographic and population analysis by district*
-
-Source:
-Ayuntamiento de Madrid (2024) Informe de Resultados. Área de Acción: Movilidad y Transporte - Encuesta de Calidad de Vida y Satisfacción con los Servicios Públicos de la Ciudad de Madrid 2024 - Nivel Distrito. Available at: https://www.madrid.es/UnidadesDescentralizadas/Calidad/Observatorio_Ciudad/06_S_Percepcion/EncuestasCalidad/EncuestaMadrides/ficheros/2024/2_distritos/Movilidad_y_Transporte.pdf (Accessed: 23 de agosto de 2025).
+Based on Quality of Life and Public Services Satisfaction of Madrid City: Informe de Resultados, Ayuntamiento de Madrid (2024).
 
 
 ### DISTRICT ANALYSIS #02A  Population vs Estimated Cyclists
@@ -268,3 +263,10 @@ This analysis includes:
 - Population-adjusted normalized rates
 
 *Last update: Automatically generated*
+
+
+**Resources:**
+Ayuntamiento de Madrid (2025) Accidentes de tráfico con implicación de bicicletas. 
+Availabe at: https://datos.madrid.es/portal/site/egob/menuitem.c05c1f754a33a9fbe4b2e4b284f1a5a0/?vgnextoid=20f4a87ebb65b510VgnVCM1000001d4a900aRCRD (Accessed: 16 August 2025)
+
+Ayuntamiento de Madrid (2024) Informe de Resultados. Área de Acción: Movilidad y Transporte - Encuesta de Calidad de Vida y Satisfacción con los Servicios Públicos de la Ciudad de Madrid 2024 - Nivel Distrito. Available at: https://www.madrid.es/UnidadesDescentralizadas/Calidad/Observatorio_Ciudad/06_S_Percepcion/EncuestasCalidad/EncuestaMadrides/ficheros/2024/2_distritos/Movilidad_y_Transporte.pdf (Accessed: 23 de agosto de 2025).
