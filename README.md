@@ -220,6 +220,14 @@ As only 8 months have 31 days, evidently less accidents will occur on the 31st, 
 Same logic applies, pondering accidents over 2 days in the weekend and over 5 weekdays.
 ![NORMALIZED WEEKEND ANALYSIS  Accident Rate Distribution](output_graphs/NORMALIZED%20WEEKEND%20ANALYSIS_%20Accident%20Rate%20Distribution.png)
 
+### By age group over reported usage
+Based in usage survey from 2024.
+![By Age group over reported usage](output_graphs/Analysis%20By%20Age%20Group%20over%20reported%20usage%20(2024%20based).png)
+
+### By sex and Age group over reported usage
+Based in usage survey from 2024.
+![By sex and Age group over reported usage](output_graphs/By%20sex%20and%20age%20group%20over%20reported%20usage%20(2024%20based).png)
+
 ---
 
 ## 🏘️ District Analysis
