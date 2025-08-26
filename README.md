@@ -107,6 +107,11 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ![Association Strength Analysis  Cramér's V with 'year'](output_graphs/Association%20Strength%20Analysis_%20Cramér's%20V%20with%20'year'.png)
 
+
+### Significant Variable Associations Summary
+
+![Significant Variable Associations Summary](output_graphs/Significant Variable Associations Summary.png)
+
 ---
 
 ## 📅 Temporal Analysis
