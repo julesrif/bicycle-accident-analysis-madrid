@@ -2,17 +2,62 @@
 
 This project contains a comprehensive analysis of bicycle accidents in Madrid, including temporal, geographic, demographic analysis and statistical associations.
 
-## 📋 Analysis Index
+---
 
-- [📊 General Analysis](#overview)
-- [🔗 Association Analysis](#association)
-- [📅 Temporal Analysis](#temporal)
-- [🗺️ Yearly Maps](#yearly-maps)
-- [🏘️ District Analysis](#district)
-- [👥 Demographic Analysis](#demographics)
-- [📈 Normalized Analysis](#normalized)
+## 🗺️ Yearly Maps
+
+*Geographic distribution of accidents by year*
+
+### Bicycle accidents Madrid - Year  2020
+
+![Bicycle accidents Madrid - Year  2020](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202020.png)
+
+### Bicycle accidents Madrid - Year  2021
+
+![Bicycle accidents Madrid - Year  2021](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202021.png)
+
+### Bicycle accidents Madrid - Year  2022
+
+![Bicycle accidents Madrid - Year  2022](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202022.png)
+
+### Bicycle accidents Madrid - Year  2023
+
+![Bicycle accidents Madrid - Year  2023](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202023.png)
+
+### Bicycle accidents Madrid - Year  2024
+
+![Bicycle accidents Madrid - Year  2024](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202024.png)
+
+### Bicycle accidents Madrid - Year  2025
+
+![Bicycle accidents Madrid - Year  2025](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202025.png)
+
 
 ---
+
+## 📅 Temporal Analysis
+
+*Distribution by years, months, days, and hours*
+
+### SERIES ANALYSIS #07  Hour
+
+![SERIES ANALYSIS #07  Hour](output_graphs/SERIES%20ANALYSIS%20%2307_%20Hour.png)
+
+### SERIES ANALYSIS #08  Day
+
+![SERIES ANALYSIS #08  Day](output_graphs/SERIES%20ANALYSIS%20%2308_%20Day.png)
+
+### SERIES ANALYSIS #09  Year
+
+![SERIES ANALYSIS #09  Year](output_graphs/SERIES%20ANALYSIS%20%2309_%20Year.png)
+
+### SERIES ANALYSIS #10  Month
+
+![SERIES ANALYSIS #10  Month](output_graphs/SERIES%20ANALYSIS%20%2310_%20Month.png)
+
+
+---
+
 
 ## 📊 General Analysis
 
@@ -119,58 +164,6 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 ### Association Strength Analysis  Cramér's V with 'year'
 
 ![Association Strength Analysis  Cramér's V with 'year'](output_graphs/Association%20Strength%20Analysis_%20Cramér's%20V%20with%20'year'.png)
-
----
-
-## 📅 Temporal Analysis
-
-*Distribution by years, months, days, and hours*
-
-### SERIES ANALYSIS #07  Hour
-
-![SERIES ANALYSIS #07  Hour](output_graphs/SERIES%20ANALYSIS%20%2307_%20Hour.png)
-
-### SERIES ANALYSIS #08  Day
-
-![SERIES ANALYSIS #08  Day](output_graphs/SERIES%20ANALYSIS%20%2308_%20Day.png)
-
-### SERIES ANALYSIS #09  Year
-
-![SERIES ANALYSIS #09  Year](output_graphs/SERIES%20ANALYSIS%20%2309_%20Year.png)
-
-### SERIES ANALYSIS #10  Month
-
-![SERIES ANALYSIS #10  Month](output_graphs/SERIES%20ANALYSIS%20%2310_%20Month.png)
-
----
-
-## 🗺️ Yearly Maps
-
-*Geographic distribution of accidents by year*
-
-### Bicycle accidents Madrid - Year  2020
-
-![Bicycle accidents Madrid - Year  2020](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202020.png)
-
-### Bicycle accidents Madrid - Year  2021
-
-![Bicycle accidents Madrid - Year  2021](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202021.png)
-
-### Bicycle accidents Madrid - Year  2022
-
-![Bicycle accidents Madrid - Year  2022](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202022.png)
-
-### Bicycle accidents Madrid - Year  2023
-
-![Bicycle accidents Madrid - Year  2023](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202023.png)
-
-### Bicycle accidents Madrid - Year  2024
-
-![Bicycle accidents Madrid - Year  2024](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202024.png)
-
-### Bicycle accidents Madrid - Year  2025
-
-![Bicycle accidents Madrid - Year  2025](output_graphs/Bicycle%20accidents%20Madrid%20-%20Year_%202025.png)
 
 ---
 
