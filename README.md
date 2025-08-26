@@ -1,6 +1,10 @@
-# 🚴‍♂️ Bicycle Accidents Analysis in Madrid
+# 🚴‍♂️ Bicycle Accidents Analysis in Madrid, Spain 
 
 This project contains a comprehensive analysis of bicycle accidents in Madrid, including temporal, geographic, demographic analysis and statistical associations.
+
+Source:
+Ayuntamiento de Madrid (2025) Accidentes de tráfico con implicación de bicicletas. 
+Availabe at: https://datos.madrid.es/portal/site/egob/menuitem.c05c1f754a33a9fbe4b2e4b284f1a5a0/?vgnextoid=20f4a87ebb65b510VgnVCM1000001d4a900aRCRD (Accessed: 16 August 2025)
 
 ---
 
@@ -141,39 +145,15 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 ![Cross tabulation #6 Age Group vs Nighttime](output_graphs/ANALYSIS%20%2306_%20Cross-tabulation%20Analysis.png)
 
 
----
-
-## 📅 Temporal Analysis
-
-*Distribution by years, months, days, and hours*
-
-### SERIES ANALYSIS #07  Hour
-
-![SERIES ANALYSIS #07  Hour](output_graphs/SERIES%20ANALYSIS%20%2307_%20Hour.png)
-
-### SERIES ANALYSIS #08  Day
-
-![SERIES ANALYSIS #08  Day](output_graphs/SERIES%20ANALYSIS%20%2308_%20Day.png)
-
-### SERIES ANALYSIS #09  Year
-
-![SERIES ANALYSIS #09  Year](output_graphs/SERIES%20ANALYSIS%20%2309_%20Year.png)
-
-### SERIES ANALYSIS #10  Month
-
-![SERIES ANALYSIS #10  Month](output_graphs/SERIES%20ANALYSIS%20%2310_%20Month.png)
-
-
----
-
-
-## 📊 General Analysis
-
-*Overall variable distribution and categorical analysis*
-
-### BINARY VARIABLES DISTRIBUTION OVERVIEW
+ ### BINARY VARIABLES DISTRIBUTION OVERVIEW
 
 ![BINARY VARIABLES DISTRIBUTION OVERVIEW](output_graphs/BINARY%20VARIABLES%20DISTRIBUTION%20OVERVIEW.png)
+
+ ---
+
+ ## 📊 General Analysis
+
+*Overall variable distribution and categorical analysis*
 
 ### CATEGORICAL ANALYSIS #01  District
 
@@ -199,12 +179,56 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ![CATEGORICAL ANALYSIS #06  Injury](output_graphs/CATEGORICAL%20ANALYSIS%20%2306_%20Injury.png)
 
+ 
 ---
 
+## 📅 Temporal Analysis
+
+*Distribution by years, months, days, and hours*
+
+### SERIES ANALYSIS #07  Hour
+
+![SERIES ANALYSIS #07  Hour](output_graphs/SERIES%20ANALYSIS%20%2307_%20Hour.png)
+
+### SERIES ANALYSIS #08  Day
+
+![SERIES ANALYSIS #08  Day](output_graphs/SERIES%20ANALYSIS%20%2308_%20Day.png)
+
+### SERIES ANALYSIS #09  Year
+
+![SERIES ANALYSIS #09  Year](output_graphs/SERIES%20ANALYSIS%20%2309_%20Year.png)
+
+### SERIES ANALYSIS #10  Month
+
+![SERIES ANALYSIS #10  Month](output_graphs/SERIES%20ANALYSIS%20%2310_%20Month.png)
+
+---
+
+## 📈 Normalized Analysis
+
+*Normalized rates and adjusted distributions*
+
+### NORMALIZED HOLIDAY ANALYSIS  Accident Rate Distribution
+As there are few holidays than regular days, we ponder the occurence of each kind of day to calculate the accident distribution.
+![NORMALIZED HOLIDAY ANALYSIS  Accident Rate Distribution](output_graphs/NORMALIZED%20HOLIDAY%20ANALYSIS_%20Accident%20Rate%20Distribution.png)
+
+### NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution
+As only 8 months have 31 days, evidently less accidents will occur on the 31st, but that does not mean that the 31st is _safer_.
+![NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution](output_graphs/NORMALIZED%20SERIES%20ANALYSIS%20%2301_%20Daily%20Accident%20Distribution.png)
+
+### NORMALIZED WEEKEND ANALYSIS  Accident Rate Distribution
+Same logic applies, pondering accidents over 2 days in the weekend and over 5 weekdays.
+![NORMALIZED WEEKEND ANALYSIS  Accident Rate Distribution](output_graphs/NORMALIZED%20WEEKEND%20ANALYSIS_%20Accident%20Rate%20Distribution.png)
+
+---
 
 ## 🏘️ District Analysis
 
 *Demographic and population analysis by district*
+
+Source:
+Ayuntamiento de Madrid (2024) Informe de Resultados. Área de Acción: Movilidad y Transporte - Encuesta de Calidad de Vida y Satisfacción con los Servicios Públicos de la Ciudad de Madrid 2024 - Nivel Distrito. Available at: https://www.madrid.es/UnidadesDescentralizadas/Calidad/Observatorio_Ciudad/06_S_Percepcion/EncuestasCalidad/EncuestaMadrides/ficheros/2024/2_distritos/Movilidad_y_Transporte.pdf (Accessed: 23 de agosto de 2025).
+
 
 ### DISTRICT ANALYSIS #02A  Population vs Estimated Cyclists
 
@@ -228,23 +252,6 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ![By sex and age group over reported usage (2024 based)](output_graphs/By%20sex%20and%20age%20group%20over%20reported%20usage%20(2024%20based).png)
 
----
-
-## 📈 Normalized Analysis
-
-*Normalized rates and adjusted distributions*
-
-### NORMALIZED HOLIDAY ANALYSIS  Accident Rate Distribution
-
-![NORMALIZED HOLIDAY ANALYSIS  Accident Rate Distribution](output_graphs/NORMALIZED%20HOLIDAY%20ANALYSIS_%20Accident%20Rate%20Distribution.png)
-
-### NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution
-
-![NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution](output_graphs/NORMALIZED%20SERIES%20ANALYSIS%20%2301_%20Daily%20Accident%20Distribution.png)
-
-### NORMALIZED WEEKEND ANALYSIS  Accident Rate Distribution
-
-![NORMALIZED WEEKEND ANALYSIS  Accident Rate Distribution](output_graphs/NORMALIZED%20WEEKEND%20ANALYSIS_%20Accident%20Rate%20Distribution.png)
 
 ---
 
