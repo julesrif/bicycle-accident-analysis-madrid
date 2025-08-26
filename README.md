@@ -1,9 +1,6 @@
-# 🚴‍♂️ Bicycle Accidents Analysis in Madrid, Spain 
-
-This project contains a comprehensive analysis of bicycle accidents in Madrid, including temporal, geographic, demographic analysis and statistical associations.
-Based on bicycle traffic accidents report from Ayuntamiento de Madrid (2025).
-
 # Summary
+
+ℹ️ This analysis was conducted as part of the _MSc in Artificial Intelligence_ program in University of Essex, Course 'Launch into Computing July 2025 A'.
 
 ## Assignment Instructions:
 Download a publicly available dataset (e.g., global temperature trends, e-commerce sales, or COVID-19 statistics). Using Python (Pandas and Matplotlib libraries), perform the following:
@@ -15,9 +12,9 @@ Create visualisations to showcase key insights (e.g., bar graphs, line charts).
 ## Approach
 A dataset of bicycle accidents recorded between January 2020 and June 2025 was used (Ayuntamiento de Madrid, 2025). It contains police accident reports where a bicycle was involved.  
 
-Normalisation was applied to distinguish weekdays from weekends, regular days from public holidays (Ayuntamiento de Madrid, 2025), and daytime from night-time (U.S. Naval Observatory, 2025).  
+Normalisation was applied to differentiate weekdays from weekends, regular days from public holidays (Ayuntamiento de Madrid, 2025), and daytime from night-time (U.S. Naval Observatory, 2025).  
 
-Extrapolation based on neighbourhood population was conducted using reported bicycle usage (Ayuntamiento de Madrid, 2024). The report provides figures by district, age, and sex, but not collectively. Age groups were aligned with this report to ensure consistency and improve readability.  
+Extrapolation based on neighbourhood population was conducted using reported bicycle usage (Ayuntamiento de Madrid, 2024). The report provides figures by district, age, and sex, but not collectively. Age groups were aligned with this report to ensure consistency and improve readability as Child (0 to 9 years old), Young (10 to 29), Adult (30 to 54), Older Adult (55 to 64), and Elderly (65+).
 
 ## Limitations
 - The analysed period includes:  
@@ -28,8 +25,22 @@ Extrapolation based on neighbourhood population was conducted using reported bic
 - Normalisation may be inaccurate, as it relies solely on the 2024 bicycle usage report (Ayuntamiento de Madrid, 2024); no equivalent reports were found.  
 - Extrapolations were based on district-level population distribution in 2025 (Ayuntamiento de Madrid, 2025); no earlier data were available.  
 - Weather data (e.g., rainfall) were unavailable, preventing analysis of whether accidents increase on rainy days. This may lead to misleading interpretations.  
+- Geo-spatial data were not cross-referenced
+- Bicycle lanes were not considered
+- Bicycle traffic sensor measurements by district were not used, and it could reflect rush hour.
 
+# Conclusion
+There is a slight but steady increase in bicycle accidents each year, with steady seasonality during summer holidays and plain winter, which may be affected by unusual rainfalls. Intoxicated cyclist involved in accidents were scarse. The absolute number of nighttime accidents concentrated in downtown districts of Chamberi, Centro and Chamartin.
+There is an unusually high quantity of Young cyclist involved in accidents as passengers, while Elderly and Older Adults are mainly affected as pedestrians on bicyle accidents.
+Most accidents were falls, occuring in Moncloa-Aravaca, Moratalaz or Fuencarral-El Pardo, not dense or central districts.
+Rear-end collisions occur in Salamanca, Tetuan and Centro, where bicycle traffic goes along with the rest of the vehicles (own observation), which is consistent with traffic dyunamics in these areas.
+By considering reported usage of the bicycle on each age group, Older Adults face approximately four times the risk of accident compared to other age groups. 
+Male Older Adults are more prone to accidents, with figures that nearly double those of Adult Males. Conversely, Female Older Adults are rarely invoved in accidents, even considering their proportion of accidents over drivers of their age group. Further analysis of available data cross-referenced with other sources is suggested for better understanding of accident causes.
+The graphs presented in this document are designed for standalone interpretation. Each figure includes axes, labels, and legends to facilitate understanding without the need for external information. Collectively, they provide a clear overview of the distributions, trends, and particularities of the analyzed data.
 
+# Declaration of use of AI tools
+Visualisation from Chi^2 onwards were enhanced with Claude Sonnet 4 (Anthropic, 2025). Interpretation and analytical conclusions are the autorh's own.
+ChatGPT (OpenAI, 2025) was used to correct English grammar and translate glossaries.
 ---
 
 ## 🗺️ Yearly Maps
