@@ -110,7 +110,7 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ### Significant Variable Associations Summary
 
-[Significant Variable Associations Summary](output_graphs/Significant Variable Associations Summary.png)
+[Significant Variable Associations Summary](output_graphs/Significant%20Variable%20Associations%20Summary.png)
 
 ---
 
