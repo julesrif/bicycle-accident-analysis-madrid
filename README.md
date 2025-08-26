@@ -208,10 +208,6 @@ Availabe at: https://datos.madrid.es/portal/site/egob/menuitem.c05c1f754a33a9fbe
 
 *Normalized rates and adjusted distributions*
 
-### NORMALIZED HOLIDAY ANALYSIS  Accident Rate Distribution
-As there are few holidays than regular days, we ponder the occurence of each kind of day to calculate the accident distribution.
-![NORMALIZED HOLIDAY ANALYSIS  Accident Rate Distribution](output_graphs/NORMALIZED%20HOLIDAY%20ANALYSIS_%20Accident%20Rate%20Distribution.png)
-
 ### NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution
 As only 8 months have 31 days, evidently less accidents will occur on the 31st, but that does not mean that the 31st is _safer_.
 ![NORMALIZED SERIES ANALYSIS #01  Daily Accident Distribution](output_graphs/NORMALIZED%20SERIES%20ANALYSIS%20%2301_%20Daily%20Accident%20Distribution.png)
@@ -219,6 +215,10 @@ As only 8 months have 31 days, evidently less accidents will occur on the 31st, 
 ### NORMALIZED WEEKEND ANALYSIS  Accident Rate Distribution
 Same logic applies, pondering accidents over 2 days in the weekend and over 5 weekdays.
 ![NORMALIZED WEEKEND ANALYSIS  Accident Rate Distribution](output_graphs/NORMALIZED%20WEEKEND%20ANALYSIS_%20Accident%20Rate%20Distribution.png)
+
+### NORMALIZED HOLIDAY ANALYSIS  Accident Rate Distribution
+As there are few holidays than regular days, we ponder the occurence of each kind of day to calculate the accident distribution.
+![NORMALIZED HOLIDAY ANALYSIS  Accident Rate Distribution](output_graphs/NORMALIZED%20HOLIDAY%20ANALYSIS_%20Accident%20Rate%20Distribution.png)
 
 ---
 
