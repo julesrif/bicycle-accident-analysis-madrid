@@ -3,6 +3,33 @@
 This project contains a comprehensive analysis of bicycle accidents in Madrid, including temporal, geographic, demographic analysis and statistical associations.
 Based on bicycle traffic accidents report from Ayuntamiento de Madrid (2025).
 
+# Summary
+
+## Assignment Instructions:
+Download a publicly available dataset (e.g., global temperature trends, e-commerce sales, or COVID-19 statistics). Using Python (Pandas and Matplotlib libraries), perform the following:
+
+Load and clean the dataset.
+Conduct a basic analysis (e.g., mean, median, trends, correlations).
+Create visualisations to showcase key insights (e.g., bar graphs, line charts).
+
+## Approach
+A dataset of bicycle accidents recorded between January 2020 and June 2025 was used (Ayuntamiento de Madrid, 2025). It contains police accident reports where a bicycle was involved.  
+
+Normalisation was applied to distinguish weekdays from weekends, regular days from public holidays (Ayuntamiento de Madrid, 2025), and daytime from night-time (U.S. Naval Observatory, 2025).  
+
+Extrapolation based on neighbourhood population was conducted using reported bicycle usage (Ayuntamiento de Madrid, 2024). The report provides figures by district, age, and sex, but not collectively. Age groups were aligned with this report to ensure consistency and improve readability.  
+
+## Limitations
+- The analysed period includes:  
+  - The COVID-19 lockdown in Madrid during 2020.  
+  - Data from 2025 up to June.  
+  - The most recent records, which may be revised within six months of publication.  
+
+- Normalisation may be inaccurate, as it relies solely on the 2024 bicycle usage report (Ayuntamiento de Madrid, 2024); no equivalent reports were found.  
+- Extrapolations were based on district-level population distribution in 2025 (Ayuntamiento de Madrid, 2025); no earlier data were available.  
+- Weather data (e.g., rainfall) were unavailable, preventing analysis of whether accidents increase on rainy days. This may lead to misleading interpretations.  
+
+
 ---
 
 ## 🗺️ Yearly Maps
@@ -266,7 +293,19 @@ This analysis includes:
 
 
 **Resources:**
-Ayuntamiento de Madrid (2025) Accidentes de tráfico con implicación de bicicletas. 
+Ayuntamiento de Madrid (2025) Accidentes de tráfico con implicación de bicicletas. [Online]. 
 Availabe at: https://datos.madrid.es/portal/site/egob/menuitem.c05c1f754a33a9fbe4b2e4b284f1a5a0/?vgnextoid=20f4a87ebb65b510VgnVCM1000001d4a900aRCRD (Accessed: 16 August 2025)
 
-Ayuntamiento de Madrid (2024) Informe de Resultados. Área de Acción: Movilidad y Transporte - Encuesta de Calidad de Vida y Satisfacción con los Servicios Públicos de la Ciudad de Madrid 2024 - Nivel Distrito. Available at: https://www.madrid.es/UnidadesDescentralizadas/Calidad/Observatorio_Ciudad/06_S_Percepcion/EncuestasCalidad/EncuestaMadrides/ficheros/2024/2_distritos/Movilidad_y_Transporte.pdf (Accessed: 23 de agosto de 2025).
+Ayuntamiento de Madrid (2025) Distritos en cifras. [Online]. Available at: https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Distritos-en-cifras/Distritos-en-cifras-Informacion-de-Barrios-/?vgnextoid=0e9bcc2419cdd410VgnVCM2000000c205a0aRCRD&vgnextchannel=27002d05cb71b310VgnVCM1000000b205a0aRCRD
+ (Accessed: 22 August 2025).
+
+Ayuntamiento de Madrid (2025) Festivos regionales y locales — año en curso [Online]. Available at: https://datos.comunidad.madrid/dataset/festivos_regionales_locales
+ (Accessed: 24 August 2025). 
+
+Ayuntamiento de Madrid (2025) Festivos regionales y locales — histórico [Online]. Available at: https://datos.comunidad.madrid/dataset/festivos_regionales_locales_historico
+ (Accessed: 24 August 2025).
+
+Ayuntamiento de Madrid (2024) Informe de Resultados. Área de Acción: Movilidad y Transporte - Encuesta de Calidad de Vida y Satisfacción con los Servicios Públicos de la Ciudad de Madrid 2024 - Nivel Distrito. [Online]. Available at: https://www.madrid.es/UnidadesDescentralizadas/Calidad/Observatorio_Ciudad/06_S_Percepcion/EncuestasCalidad/EncuestaMadrides/ficheros/2024/2_distritos/Movilidad_y_Transporte.pdf (Accessed: 23 de agosto de 2025).
+
+U.S. Naval Observatory, Astronomical Applications Dept. (2025) Table of Sunrise/Sunset, Moonrise/Moonset, or Twilight Times for an Entire Year. [Online]. U.S. Naval Observatory. Available at: https://aa.usno.navy.mil/data/RS_OneYear
+ (Accessed: 24 August 2025).
