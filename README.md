@@ -118,27 +118,27 @@ This project contains a comprehensive analysis of bicycle accidents in Madrid, i
 
 ### Cross tabulation #1 - Accident Type vs Person type 
 
-![Cross tabulation #1 Accident Type vs Person type](output_graphs/ANALYSIS%20#01_%20Cross-tabulation%20Analysis.png)
+![Cross tabulation #1 Accident Type vs Person type](output_graphs/ANALYSIS%20%2301_%20Cross-tabulation%20Analysis.png)
 
 ### Cross tabulation #2 - Hour vs Positive Alcohol
 
-![Cross tabulation #2 Hour vs Positive Alcohol](output_graphs/ANALYSIS%20#02_%20Cross-tabulation%20Analysis.png)
+![Cross tabulation #2 Hour vs Positive Alcohol](output_graphs/ANALYSIS%20%2302_%20Cross-tabulation%20Analysis.png)
 
 ### Cross tabulation #3 - District vs Accident Type
 
-![Cross tabulation #3 District vs Accident Type](output_graphs/ANALYSIS%20#03_%20Cross-tabulation%20Analysis.png)
+![Cross tabulation #3 District vs Accident Type](output_graphs/ANALYSIS%20%2303_%20Cross-tabulation%20Analysis.png)
 
 ### Cross tabulation #4 - Person Type vs Age Group
 
-![Cross tabulation #4 Person Type vs Age Group](output_graphs/ANALYSIS%20#04_%20Cross-tabulation%20Analysis.png)
+![Cross tabulation #4 Person Type vs Age Group](output_graphs/ANALYSIS%20%2304_%20Cross-tabulation%20Analysis.png)
 
 ### Cross tabulation #5 - Sex vs Person Type
 
-![Cross tabulation #5 Sex vs Person Type](output_graphs/ANALYSIS%20#05_%20Cross-tabulation%20Analysis.png)
+![Cross tabulation #5 Sex vs Person Type](output_graphs/ANALYSIS%20%2305_%20Cross-tabulation%20Analysis.png)
 
 ### Cross tabulation #6 - Age Group vs Nighttime
 
-![Cross tabulation #6 Age Group vs Nighttime](output_graphs/ANALYSIS%20#06_%20Cross-tabulation%20Analysis.png)
+![Cross tabulation #6 Age Group vs Nighttime](output_graphs/ANALYSIS%20%2306_%20Cross-tabulation%20Analysis.png)
 
 
 ---
